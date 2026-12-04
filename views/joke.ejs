@@ -1,0 +1,15 @@
+<%- include('partials/header.ejs') %>
+<div class="container">
+    <h1>Your Joke:</h1>
+    <div>
+        <h2><%= name %></h2>
+        <h3><%= joke %></h3>
+        <form action="/joke" method="POST">
+            <input type="hidden" name="category" value="<%= category %>">
+            <input type="hidden" name="name" value="<%= name %>">
+            <button class="one-more-joke">Give one more</button>
+        </form>
+    </div>
+
+</div>
+<%- include('partials/footer.ejs') %>

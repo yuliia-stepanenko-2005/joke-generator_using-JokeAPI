@@ -1,0 +1,24 @@
+<%- include('partials/header.ejs') %>
+<div class="container">
+    <h1>Get Your Joke</h1>
+    <form method="POST" action="/joke">
+        <label for="name">Your name:</label>
+        <input type="text" id="name" name="name" placeholder="Name">
+        <p>Category</p>
+        <label for="category">
+            <select name="category" class="form-select">
+                <option value="any">Any</option>
+                <option value="misc">Misc</option>
+                <option value="programming">Programming</option>
+                <option value="dark">Dark</option>
+                <option value="pun">Pun</option>
+                <option value="spooky">Spooky</option>
+                <option value="social">Social</option>
+                <option value="christmas">Christmas</option>
+            </select>
+        </label>
+        <br>
+        <input type="submit" value="Get a joke">
+    </form>
+</div>
+<%- include("partials/footer.ejs") %>
